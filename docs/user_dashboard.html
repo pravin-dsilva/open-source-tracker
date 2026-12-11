@@ -2835,6 +2835,13 @@
 							<tbody>
 								
 								<tr>
+									<td>Enable logging for kubeadm join command</td>
+									<td>provider-ibmcloud-test-infra</td>
+									<td><a href="https://github.com/kubernetes-sigs/provider-ibmcloud-test-infra/pull/153" target="_blank">https://github.com/kubernetes-sigs/provider-ibmcloud-test-infra/pull/153</a></td>
+									<td>2026-12-11T06:39:25Z</td>
+								</tr>
+								
+								<tr>
 									<td>pass PowerVS API key to kubetest2-tf via --powervs-api-key-file</td>
 									<td>test-infra</td>
 									<td><a href="https://github.com/ppc64le-cloud/test-infra/pull/646" target="_blank">https://github.com/ppc64le-cloud/test-infra/pull/646</a></td>
@@ -3035,13 +3042,6 @@
 									<td>test-infra</td>
 									<td><a href="https://github.com/kubernetes/test-infra/pull/36780" target="_blank">https://github.com/kubernetes/test-infra/pull/36780</a></td>
 									<td>2026-04-10T12:30:25Z</td>
-								</tr>
-								
-								<tr>
-									<td>Remove conformance jobs for 1.32 and 1.33 running on internal Prow</td>
-									<td>test-infra</td>
-									<td><a href="https://github.com/ppc64le-cloud/test-infra/pull/602" target="_blank">https://github.com/ppc64le-cloud/test-infra/pull/602</a></td>
-									<td>2026-03-31T11:14:47Z</td>
 								</tr>
 								
 							</tbody>
@@ -3312,7 +3312,7 @@
 									<td>fix (ocp): add model pods as part of ps</td>
 									<td>project-ai-services</td>
 									<td><a href="https://github.com/IBM/project-ai-services/pull/1928" target="_blank">https://github.com/IBM/project-ai-services/pull/1928</a></td>
-									<td>2026-12-10T13:03:47Z</td>
+									<td>2026-12-11T13:22:36Z</td>
 								</tr>
 								
 								<tr>
@@ -3339,6 +3339,13 @@
 								<tr><th>Title</th><th>Repository</th><th>URL</th><th>Updated At</th></tr>
 							</thead>
 							<tbody>
+								
+								<tr>
+									<td>fix: change default private ingress port to 9444</td>
+									<td>project-ai-services</td>
+									<td><a href="https://github.com/IBM/project-ai-services/pull/1961" target="_blank">https://github.com/IBM/project-ai-services/pull/1961</a></td>
+									<td>2026-12-11T07:21:49Z</td>
+								</tr>
 								
 								<tr>
 									<td>add ai-services version in must-gather</td>
@@ -3543,13 +3550,6 @@
 									<td>2026-09-11T12:35:34Z</td>
 								</tr>
 								
-								<tr>
-									<td>fix(catalog): reset worker pod on catalog --reset-podman-auth</td>
-									<td>project-ai-services</td>
-									<td><a href="https://github.com/IBM/project-ai-services/pull/1456" target="_blank">https://github.com/IBM/project-ai-services/pull/1456</a></td>
-									<td>2026-09-11T09:16:46Z</td>
-								</tr>
-								
 							</tbody>
 						</table>
 						
@@ -3601,6 +3601,13 @@
 								<tr><th>Title</th><th>Repository</th><th>URL</th><th>Updated At</th></tr>
 							</thead>
 							<tbody>
+								
+								<tr>
+									<td>fix(deps): bump k8s.io/client-go to v0.37.4 to resolve PVR0995296</td>
+									<td>project-ai-services</td>
+									<td><a href="https://github.com/IBM/project-ai-services/pull/1969" target="_blank">https://github.com/IBM/project-ai-services/pull/1969</a></td>
+									<td>2026-12-11T10:11:54Z</td>
+								</tr>
 								
 								<tr>
 									<td>fix(cicd): make image signature pipeline resilient to build failures and auto-sign opensearch image</td>
@@ -3939,10 +3946,24 @@
 							<tbody>
 								
 								<tr>
-									<td>Load the operator list from operators.conf</td>
+									<td>ote: take default bastion/rhcos images from jenkins global config</td>
 									<td>jenkins-infra</td>
-									<td><a href="https://github.com/ppc64le-cloud/jenkins-infra/pull/406" target="_blank">https://github.com/ppc64le-cloud/jenkins-infra/pull/406</a></td>
-									<td>2026-12-10T06:43:53Z</td>
+									<td><a href="https://github.com/ppc64le-cloud/jenkins-infra/pull/407" target="_blank">https://github.com/ppc64le-cloud/jenkins-infra/pull/407</a></td>
+									<td>2026-12-11T11:33:54Z</td>
+								</tr>
+								
+								<tr>
+									<td>🌱 Update PowerVS image to CentOS Stream 10 with Kubernetes v1.36.5</td>
+									<td>cluster-api-provider-ibmcloud</td>
+									<td><a href="https://github.com/kubernetes-sigs/cluster-api-provider-ibmcloud/pull/3066" target="_blank">https://github.com/kubernetes-sigs/cluster-api-provider-ibmcloud/pull/3066</a></td>
+									<td>2026-12-11T06:38:35Z</td>
+								</tr>
+								
+								<tr>
+									<td>🌱 Update VPC image to Ubuntu 24.04 with Kubernetes v1.36.5</td>
+									<td>cluster-api-provider-ibmcloud</td>
+									<td><a href="https://github.com/kubernetes-sigs/cluster-api-provider-ibmcloud/pull/3065" target="_blank">https://github.com/kubernetes-sigs/cluster-api-provider-ibmcloud/pull/3065</a></td>
+									<td>2026-12-11T06:38:32Z</td>
 								</tr>
 								
 								<tr>
@@ -4075,7 +4096,7 @@
 									<td>Ignore storage type and user data drift on instances</td>
 									<td>ocp4-upi-powervs</td>
 									<td><a href="https://github.com/ocp-power-automation/ocp4-upi-powervs/pull/576" target="_blank">https://github.com/ocp-power-automation/ocp4-upi-powervs/pull/576</a></td>
-									<td>2026-12-10T10:49:10Z</td>
+									<td>2026-12-11T10:49:09Z</td>
 								</tr>
 								
 								<tr>
@@ -4095,6 +4116,13 @@
 								<tr><th>Title</th><th>Repository</th><th>URL</th><th>Updated At</th></tr>
 							</thead>
 							<tbody>
+								
+								<tr>
+									<td>Load the operator list from operators.conf</td>
+									<td>jenkins-infra</td>
+									<td><a href="https://github.com/ppc64le-cloud/jenkins-infra/pull/406" target="_blank">https://github.com/ppc64le-cloud/jenkins-infra/pull/406</a></td>
+									<td>2026-12-10T14:24:23Z</td>
+								</tr>
 								
 								<tr>
 									<td>Add OCP operator test job for on-prem PowerVC</td>
@@ -4299,13 +4327,6 @@
 									<td>2026-08-06T14:18:56Z</td>
 								</tr>
 								
-								<tr>
-									<td>Promote powervs-cloud-controller-manager:18eb523 to registry.k8s.io</td>
-									<td>k8s.io</td>
-									<td><a href="https://github.com/aman4433/k8s.io/pull/1" target="_blank">https://github.com/aman4433/k8s.io/pull/1</a></td>
-									<td>2026-08-06T10:38:44Z</td>
-								</tr>
-								
 							</tbody>
 						</table>
 						
@@ -4471,10 +4492,10 @@
 							<tbody>
 								
 								<tr>
-									<td>[core] Raise pyarrow upper cap to <27.0.0</td>
-									<td>autogluon</td>
-									<td><a href="https://github.com/autogluon/autogluon/pull/6110" target="_blank">https://github.com/autogluon/autogluon/pull/6110</a></td>
-									<td>2026-12-08T10:14:11Z</td>
+									<td>fix: forecast triton restart fix</td>
+									<td>project-ai-services</td>
+									<td><a href="https://github.com/IBM/project-ai-services/pull/1971" target="_blank">https://github.com/IBM/project-ai-services/pull/1971</a></td>
+									<td>2026-12-11T13:27:11Z</td>
 								</tr>
 								
 								<tr>
@@ -4508,6 +4529,13 @@
 								<tr><th>Title</th><th>Repository</th><th>URL</th><th>Updated At</th></tr>
 							</thead>
 							<tbody>
+								
+								<tr>
+									<td>[core] Raise pyarrow upper cap to <27.0.0</td>
+									<td>autogluon</td>
+									<td><a href="https://github.com/autogluon/autogluon/pull/6110" target="_blank">https://github.com/autogluon/autogluon/pull/6110</a></td>
+									<td>2026-12-11T10:06:22Z</td>
+								</tr>
 								
 								<tr>
 									<td>fix: Made Forecast Feature columns an optional parameter</td>
@@ -4710,13 +4738,6 @@
 									<td>power-access-cloud</td>
 									<td><a href="https://github.com/IBM/power-access-cloud/pull/64" target="_blank">https://github.com/IBM/power-access-cloud/pull/64</a></td>
 									<td>2026-04-09T04:40:16Z</td>
-								</tr>
-								
-								<tr>
-									<td>requirements: bumped packages for python3.13</td>
-									<td>teuthology</td>
-									<td><a href="https://github.com/ceph/teuthology/pull/2150" target="_blank">https://github.com/ceph/teuthology/pull/2150</a></td>
-									<td>2026-03-06T23:04:56Z</td>
 								</tr>
 								
 							</tbody>
@@ -5504,10 +5525,10 @@
 							<tbody>
 								
 								<tr>
-									<td>DO NOT MERGE</td>
+									<td>[DO NOT MERGE] MULTIARCH-6597: Fix periodics for PowerVS hosted clusters </td>
 									<td>release</td>
 									<td><a href="https://github.com/openshift/release/pull/90188" target="_blank">https://github.com/openshift/release/pull/90188</a></td>
-									<td>2026-12-10T11:51:24Z</td>
+									<td>2026-12-11T11:58:00Z</td>
 								</tr>
 								
 								<tr>
@@ -5616,13 +5637,6 @@
 							<tbody>
 								
 								<tr>
-									<td>Fix granite EE variants</td>
-									<td>project-ai-services</td>
-									<td><a href="https://github.com/IBM/project-ai-services/pull/1958" target="_blank">https://github.com/IBM/project-ai-services/pull/1958</a></td>
-									<td>2026-12-10T11:03:35Z</td>
-								</tr>
-								
-								<tr>
 									<td>Bug fix on destroy flow and logging improvements</td>
 									<td>project-pim</td>
 									<td><a href="https://github.com/IBM/project-pim/pull/34" target="_blank">https://github.com/IBM/project-pim/pull/34</a></td>
@@ -5667,6 +5681,13 @@
 								<tr><th>Title</th><th>Repository</th><th>URL</th><th>Updated At</th></tr>
 							</thead>
 							<tbody>
+								
+								<tr>
+									<td>Fix granite EE variants</td>
+									<td>project-ai-services</td>
+									<td><a href="https://github.com/IBM/project-ai-services/pull/1958" target="_blank">https://github.com/IBM/project-ai-services/pull/1958</a></td>
+									<td>2026-12-11T05:00:04Z</td>
+								</tr>
 								
 								<tr>
 									<td>Increase vllm-cpu standard profile context to 32k</td>
@@ -5869,13 +5890,6 @@
 									<td>project-ai-services</td>
 									<td><a href="https://github.com/IBM/project-ai-services/pull/1393" target="_blank">https://github.com/IBM/project-ai-services/pull/1393</a></td>
 									<td>2026-09-04T08:27:22Z</td>
-								</tr>
-								
-								<tr>
-									<td>Miscellaneous Digitize Improvements</td>
-									<td>project-ai-services</td>
-									<td><a href="https://github.com/IBM/project-ai-services/pull/1369" target="_blank">https://github.com/IBM/project-ai-services/pull/1369</a></td>
-									<td>2026-09-02T13:04:45Z</td>
 								</tr>
 								
 							</tbody>
@@ -6390,6 +6404,13 @@
 							<tbody>
 								
 								<tr>
+									<td>Release notes 050</td>
+									<td>project-ai-services</td>
+									<td><a href="https://github.com/IBM/project-ai-services/pull/1965" target="_blank">https://github.com/IBM/project-ai-services/pull/1965</a></td>
+									<td>2026-12-11T06:09:23Z</td>
+								</tr>
+								
+								<tr>
 									<td>Fixing version mismatch error - opencv</td>
 									<td>build-scripts</td>
 									<td><a href="https://github.com/ppc64le/build-scripts/pull/8970" target="_blank">https://github.com/ppc64le/build-scripts/pull/8970</a></td>
@@ -6516,7 +6537,7 @@
 									<td>📖 Release Doc - v1.16</td>
 									<td>cluster-api</td>
 									<td><a href="https://github.com/kubernetes-sigs/cluster-api/pull/14562" target="_blank">https://github.com/kubernetes-sigs/cluster-api/pull/14562</a></td>
-									<td>2026-12-10T10:57:28Z</td>
+									<td>2026-12-10T16:08:47Z</td>
 								</tr>
 								
 								<tr>
@@ -7752,10 +7773,10 @@
 							<tbody>
 								
 								<tr>
-									<td>fix: Models Templates CLI to print supported profiles for each models</td>
+									<td>Propogate RequestID to Worker + Enhance logs in Worker + LiteLLM errors sanitize</td>
 									<td>project-ai-services</td>
-									<td><a href="https://github.com/IBM/project-ai-services/pull/1959" target="_blank">https://github.com/IBM/project-ai-services/pull/1959</a></td>
-									<td>2026-12-10T12:36:17Z</td>
+									<td><a href="https://github.com/IBM/project-ai-services/pull/1974" target="_blank">https://github.com/IBM/project-ai-services/pull/1974</a></td>
+									<td>2026-12-11T13:12:03Z</td>
 								</tr>
 								
 								<tr>
@@ -7803,6 +7824,20 @@
 								<tr><th>Title</th><th>Repository</th><th>URL</th><th>Updated At</th></tr>
 							</thead>
 							<tbody>
+								
+								<tr>
+									<td>Add recommendations for mistral and ministral models for EE</td>
+									<td>project-ai-services</td>
+									<td><a href="https://github.com/IBM/project-ai-services/pull/1967" target="_blank">https://github.com/IBM/project-ai-services/pull/1967</a></td>
+									<td>2026-12-11T10:20:25Z</td>
+								</tr>
+								
+								<tr>
+									<td>fix: Models Templates CLI to print supported profiles for each models</td>
+									<td>project-ai-services</td>
+									<td><a href="https://github.com/IBM/project-ai-services/pull/1959" target="_blank">https://github.com/IBM/project-ai-services/pull/1959</a></td>
+									<td>2026-12-11T11:00:06Z</td>
+								</tr>
 								
 								<tr>
 									<td>Return model within connector object in GetAppByID Resp</td>
@@ -8000,20 +8035,6 @@
 									<td>2026-11-10T08:22:58Z</td>
 								</tr>
 								
-								<tr>
-									<td>[Model Manager] POST model API for local and remote model deployments</td>
-									<td>project-ai-services</td>
-									<td><a href="https://github.com/IBM/project-ai-services/pull/1719" target="_blank">https://github.com/IBM/project-ai-services/pull/1719</a></td>
-									<td>2026-11-06T05:37:56Z</td>
-								</tr>
-								
-								<tr>
-									<td>[Model Manager] Define remote configs for watsonx and vllm</td>
-									<td>project-ai-services</td>
-									<td><a href="https://github.com/IBM/project-ai-services/pull/1693" target="_blank">https://github.com/IBM/project-ai-services/pull/1693</a></td>
-									<td>2026-11-02T06:40:02Z</td>
-								</tr>
-								
 							</tbody>
 						</table>
 						
@@ -8076,6 +8097,13 @@
 								<tr><th>Title</th><th>Repository</th><th>URL</th><th>Updated At</th></tr>
 							</thead>
 							<tbody>
+								
+								<tr>
+									<td>[OSE_Update]: grpcio ppc64le wheel ships unstripped debug info (cygrpc .so is 506 MB vs 17 MB)</td>
+									<td>build-scripts</td>
+									<td><a href="https://github.com/ppc64le/build-scripts/issues/8985" target="_blank">https://github.com/ppc64le/build-scripts/issues/8985</a></td>
+									<td>2026-12-11T07:09:46Z</td>
+								</tr>
 								
 								<tr>
 									<td>Cleanup: remove the code for manageIQ</td>
@@ -8278,13 +8306,6 @@
 									<td>containerd-cri-releases</td>
 									<td><a href="https://github.com/Unicamp-OpenPower/containerd-cri-releases/issues/1" target="_blank">https://github.com/Unicamp-OpenPower/containerd-cri-releases/issues/1</a></td>
 									<td>2022-05-20T05:17:39Z</td>
-								</tr>
-								
-								<tr>
-									<td>Add instrumentation</td>
-									<td>cluster-api-provider-ibmcloud</td>
-									<td><a href="https://github.com/kubernetes-sigs/cluster-api-provider-ibmcloud/issues/533" target="_blank">https://github.com/kubernetes-sigs/cluster-api-provider-ibmcloud/issues/533</a></td>
-									<td>2026-11-16T12:52:09Z</td>
 								</tr>
 								
 							</tbody>
@@ -8557,17 +8578,10 @@
 							<tbody>
 								
 								<tr>
-									<td>MULTIARCH-6023: Move 5.1 powervs capi multi-p-p nightly to lon06</td>
-									<td>release</td>
-									<td><a href="https://github.com/openshift/release/pull/90210" target="_blank">https://github.com/openshift/release/pull/90210</a></td>
-									<td>2026-12-10T12:50:59Z</td>
-								</tr>
-								
-								<tr>
 									<td>OCPBUGS-141845: Relabel worker zone in background to prevent ingress scheduling conflict</td>
 									<td>release</td>
 									<td><a href="https://github.com/openshift/release/pull/89994" target="_blank">https://github.com/openshift/release/pull/89994</a></td>
-									<td>2026-12-10T10:55:55Z</td>
+									<td>2026-12-11T10:55:40Z</td>
 								</tr>
 								
 								<tr>
@@ -8581,7 +8595,7 @@
 									<td>NO-JIRA: Temporarily move libvirt 4.18-4.21 power jobs back to p9</td>
 									<td>release</td>
 									<td><a href="https://github.com/openshift/release/pull/87429" target="_blank">https://github.com/openshift/release/pull/87429</a></td>
-									<td>2026-10-21T08:05:08Z</td>
+									<td>2026-12-11T09:31:42Z</td>
 								</tr>
 								
 								<tr>
@@ -8664,6 +8678,13 @@
 								<tr><th>Title</th><th>Repository</th><th>URL</th><th>Updated At</th></tr>
 							</thead>
 							<tbody>
+								
+								<tr>
+									<td>MULTIARCH-6023: Move 5.1 powervs capi multi-p-p nightly to lon06</td>
+									<td>release</td>
+									<td><a href="https://github.com/openshift/release/pull/90210" target="_blank">https://github.com/openshift/release/pull/90210</a></td>
+									<td>2026-12-11T10:47:50Z</td>
+								</tr>
 								
 								<tr>
 									<td>NO-JIRA:  Add Power Agent jobs to run on weekdays alongside weekend</td>
@@ -8868,13 +8889,6 @@
 									<td>2026-06-02T13:00:34Z</td>
 								</tr>
 								
-								<tr>
-									<td>NO-JIRA: Swap PowerVS CI dal10 and lon04 profiles for pre-4.20 compatibility</td>
-									<td>release</td>
-									<td><a href="https://github.com/openshift/release/pull/79085" target="_blank">https://github.com/openshift/release/pull/79085</a></td>
-									<td>2026-05-11T13:02:50Z</td>
-								</tr>
-								
 							</tbody>
 						</table>
 						
@@ -8902,7 +8916,7 @@
 									<td>Bump Go to 1.27.5/1.26.12</td>
 									<td>etcd</td>
 									<td><a href="https://github.com/etcd-io/etcd/issues/23073" target="_blank">https://github.com/etcd-io/etcd/issues/23073</a></td>
-									<td>2026-12-10T12:48:47Z</td>
+									<td>2026-12-11T02:25:03Z</td>
 								</tr>
 								
 								<tr>
@@ -8935,6 +8949,13 @@
 							<tbody>
 								
 								<tr>
+									<td>Bump go 1.27.5</td>
+									<td>auger</td>
+									<td><a href="https://github.com/etcd-io/auger/pull/557" target="_blank">https://github.com/etcd-io/auger/pull/557</a></td>
+									<td>2026-12-11T10:18:25Z</td>
+								</tr>
+								
+								<tr>
 									<td>Add pandas 2.3.3 build script for UBI 10</td>
 									<td>build-scripts</td>
 									<td><a href="https://github.com/ppc64le/build-scripts/pull/8878" target="_blank">https://github.com/ppc64le/build-scripts/pull/8878</a></td>
@@ -8951,6 +8972,48 @@
 								<tr><th>Title</th><th>Repository</th><th>URL</th><th>Updated At</th></tr>
 							</thead>
 							<tbody>
+								
+								<tr>
+									<td>Bump go 1.26.12</td>
+									<td>protodoc</td>
+									<td><a href="https://github.com/etcd-io/protodoc/pull/42" target="_blank">https://github.com/etcd-io/protodoc/pull/42</a></td>
+									<td>2026-12-11T11:20:30Z</td>
+								</tr>
+								
+								<tr>
+									<td>Bump go 1.27.5</td>
+									<td>etcd-operator</td>
+									<td><a href="https://github.com/etcd-io/etcd-operator/pull/592" target="_blank">https://github.com/etcd-io/etcd-operator/pull/592</a></td>
+									<td>2026-12-11T11:20:10Z</td>
+								</tr>
+								
+								<tr>
+									<td>Bump go 1.26.12</td>
+									<td>gofail</td>
+									<td><a href="https://github.com/etcd-io/gofail/pull/173" target="_blank">https://github.com/etcd-io/gofail/pull/173</a></td>
+									<td>2026-12-11T11:05:31Z</td>
+								</tr>
+								
+								<tr>
+									<td>[release-3.6] Bump go 1.26.12</td>
+									<td>raft</td>
+									<td><a href="https://github.com/etcd-io/raft/pull/572" target="_blank">https://github.com/etcd-io/raft/pull/572</a></td>
+									<td>2026-12-11T10:16:36Z</td>
+								</tr>
+								
+								<tr>
+									<td>[release-3.7] Bump go 1.26.12</td>
+									<td>raft</td>
+									<td><a href="https://github.com/etcd-io/raft/pull/571" target="_blank">https://github.com/etcd-io/raft/pull/571</a></td>
+									<td>2026-12-11T10:15:54Z</td>
+								</tr>
+								
+								<tr>
+									<td>Bump go 1.26.12</td>
+									<td>raft</td>
+									<td><a href="https://github.com/etcd-io/raft/pull/570" target="_blank">https://github.com/etcd-io/raft/pull/570</a></td>
+									<td>2026-12-11T10:16:20Z</td>
+								</tr>
 								
 								<tr>
 									<td>[release-1.3] Bump go 1.26.12</td>
@@ -9118,48 +9181,6 @@
 									<td>raft</td>
 									<td><a href="https://github.com/etcd-io/raft/pull/508" target="_blank">https://github.com/etcd-io/raft/pull/508</a></td>
 									<td>2026-08-25T15:27:59Z</td>
-								</tr>
-								
-								<tr>
-									<td>bump go 1.27.0</td>
-									<td>etcd-operator</td>
-									<td><a href="https://github.com/etcd-io/etcd-operator/pull/486" target="_blank">https://github.com/etcd-io/etcd-operator/pull/486</a></td>
-									<td>2026-08-25T13:16:14Z</td>
-								</tr>
-								
-								<tr>
-									<td>bump go 1.26.7</td>
-									<td>gofail</td>
-									<td><a href="https://github.com/etcd-io/gofail/pull/162" target="_blank">https://github.com/etcd-io/gofail/pull/162</a></td>
-									<td>2026-09-11T05:32:31Z</td>
-								</tr>
-								
-								<tr>
-									<td>[release-1.3] bump go 1.26.7</td>
-									<td>bbolt</td>
-									<td><a href="https://github.com/etcd-io/bbolt/pull/1272" target="_blank">https://github.com/etcd-io/bbolt/pull/1272</a></td>
-									<td>2026-08-26T08:50:50Z</td>
-								</tr>
-								
-								<tr>
-									<td>[release-1.4] bump go 1.26.7</td>
-									<td>bbolt</td>
-									<td><a href="https://github.com/etcd-io/bbolt/pull/1271" target="_blank">https://github.com/etcd-io/bbolt/pull/1271</a></td>
-									<td>2026-08-26T08:51:48Z</td>
-								</tr>
-								
-								<tr>
-									<td>[release-1.5] bump go 1.26.7</td>
-									<td>bbolt</td>
-									<td><a href="https://github.com/etcd-io/bbolt/pull/1270" target="_blank">https://github.com/etcd-io/bbolt/pull/1270</a></td>
-									<td>2026-08-26T08:51:13Z</td>
-								</tr>
-								
-								<tr>
-									<td>bump go 1.26.7</td>
-									<td>bbolt</td>
-									<td><a href="https://github.com/etcd-io/bbolt/pull/1269" target="_blank">https://github.com/etcd-io/bbolt/pull/1269</a></td>
-									<td>2026-08-26T08:51:03Z</td>
 								</tr>
 								
 							</tbody>
@@ -9450,6 +9471,13 @@
 							<tbody>
 								
 								<tr>
+									<td>Chatbot should validate query length from LLM tokenizer</td>
+									<td>project-ai-services</td>
+									<td><a href="https://github.com/IBM/project-ai-services/pull/1963" target="_blank">https://github.com/IBM/project-ai-services/pull/1963</a></td>
+									<td>2026-12-11T13:03:43Z</td>
+								</tr>
+								
+								<tr>
 									<td>More descriptive error message on Digitization Job</td>
 									<td>project-ai-services</td>
 									<td><a href="https://github.com/IBM/project-ai-services/pull/1950" target="_blank">https://github.com/IBM/project-ai-services/pull/1950</a></td>
@@ -9474,7 +9502,7 @@
 									<td>Propagate litellm's upstream error with stacktrace</td>
 									<td>project-ai-services</td>
 									<td><a href="https://github.com/IBM/project-ai-services/pull/1825" target="_blank">https://github.com/IBM/project-ai-services/pull/1825</a></td>
-									<td>2026-12-07T06:04:36Z</td>
+									<td>2026-12-11T06:29:27Z</td>
 								</tr>
 								
 								<tr>
@@ -10740,13 +10768,6 @@
 								</tr>
 								
 								<tr>
-									<td>[3.5] fix: use pre-built `scikit-network` wheel from ibm-power-wheels for ppc64le</td>
-									<td>opendatahub-tests</td>
-									<td><a href="https://github.com/opendatahub-io/opendatahub-tests/pull/2808" target="_blank">https://github.com/opendatahub-io/opendatahub-tests/pull/2808</a></td>
-									<td>2026-12-08T16:57:33Z</td>
-								</tr>
-								
-								<tr>
 									<td>add rhoai automation</td>
 									<td>ai-demos</td>
 									<td><a href="https://github.com/IBM/ai-demos/pull/32" target="_blank">https://github.com/IBM/ai-demos/pull/32</a></td>
@@ -10805,6 +10826,13 @@
 								<tr><th>Title</th><th>Repository</th><th>URL</th><th>Updated At</th></tr>
 							</thead>
 							<tbody>
+								
+								<tr>
+									<td>[3.5] fix: use pre-built `scikit-network` wheel from ibm-power-wheels for ppc64le</td>
+									<td>opendatahub-tests</td>
+									<td><a href="https://github.com/opendatahub-io/opendatahub-tests/pull/2808" target="_blank">https://github.com/opendatahub-io/opendatahub-tests/pull/2808</a></td>
+									<td>2026-12-10T17:50:47Z</td>
+								</tr>
 								
 								<tr>
 									<td>fix: rename dyn_client kwarg to client</td>
@@ -11009,13 +11037,6 @@
 									<td>2026-08-04T13:49:08Z</td>
 								</tr>
 								
-								<tr>
-									<td>fix: bump Go builder image to 1.26.5 to match go.mod requirement</td>
-									<td>rsct-operator</td>
-									<td><a href="https://github.com/ocp-power-automation/rsct-operator/pull/211" target="_blank">https://github.com/ocp-power-automation/rsct-operator/pull/211</a></td>
-									<td>2026-07-22T09:04:38Z</td>
-								</tr>
-								
 							</tbody>
 						</table>
 						
@@ -11043,7 +11064,7 @@
 									<td>🔒 [IBM OSPO Security Notification] — IBM/power-access-cloud</td>
 									<td>power-access-cloud</td>
 									<td><a href="https://github.com/IBM/power-access-cloud/issues/178" target="_blank">https://github.com/IBM/power-access-cloud/issues/178</a></td>
-									<td>2026-12-10T07:02:20Z</td>
+									<td>2026-12-11T07:02:21Z</td>
 								</tr>
 								
 							</tbody>
@@ -11442,6 +11463,13 @@
 								<tr><th>Title</th><th>Repository</th><th>URL</th><th>Updated At</th></tr>
 							</thead>
 							<tbody>
+								
+								<tr>
+									<td>feat: Add third-party Elinar Redact service</td>
+									<td>project-ai-services</td>
+									<td><a href="https://github.com/IBM/project-ai-services/pull/1964" target="_blank">https://github.com/IBM/project-ai-services/pull/1964</a></td>
+									<td>2026-12-11T05:53:00Z</td>
+								</tr>
 								
 								<tr>
 									<td>Add Power Systems service information</td>
